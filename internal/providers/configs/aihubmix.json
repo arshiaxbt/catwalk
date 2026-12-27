@@ -1987,6 +1987,15 @@
       "capabilities": { "vision": false, "audio": false }
     },
     {
+      "id": "flint-latest-free",
+      "name": "Flint (free)",
+      "pricing": { "input": 0, "output": 0 },
+      "context_window": 262144,
+      "default_max_tokens": 26214,
+      "reasoning": { "thinking": "never" },
+      "capabilities": { "vision": false, "audio": false }
+    },
+    {
       "id": "flint-v1.1-free",
       "name": "Flint V1.1 (free)",
       "pricing": { "input": 0, "output": 0 },
@@ -2755,6 +2764,23 @@
         "default_effort_level": "medium"
       },
       "capabilities": { "vision": true, "audio": false }
+    },
+    {
+      "id": "glm-latest-free",
+      "name": "GLM (free)",
+      "pricing": { "input": 0, "output": 0 },
+      "context_window": 1048576,
+      "default_max_tokens": 131072,
+      "reasoning": {
+        "thinking": "toggleable",
+        "effort_levels": [
+          { "value": "low", "display": "Low" },
+          { "value": "medium", "display": "Medium" },
+          { "value": "high", "display": "High" }
+        ],
+        "default_effort_level": "medium"
+      },
+      "capabilities": { "vision": false, "audio": false }
     },
     {
       "id": "gpt-4.1",
@@ -4498,6 +4524,23 @@
       "pricing": { "input": 1.1, "output": 4.4, "cache_hit": 0.55 },
       "context_window": 200000,
       "default_max_tokens": 100000,
+      "reasoning": {
+        "thinking": "toggleable",
+        "effort_levels": [
+          { "value": "low", "display": "Low" },
+          { "value": "medium", "display": "Medium" },
+          { "value": "high", "display": "High" }
+        ],
+        "default_effort_level": "medium"
+      },
+      "capabilities": { "vision": true, "audio": false }
+    },
+    {
+      "id": "oc-deepseek-v4-1-flash-economy",
+      "name": "Oc Deepseek V4.1 Flash Economy",
+      "pricing": { "input": 0.0375, "output": 0.15, "cache_hit": 0.0008 },
+      "context_window": 1000000,
+      "default_max_tokens": 393216,
       "reasoning": {
         "thinking": "toggleable",
         "effort_levels": [

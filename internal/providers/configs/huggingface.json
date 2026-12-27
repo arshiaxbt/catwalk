@@ -26,15 +26,6 @@
       "capabilities": { "vision": false, "audio": false }
     },
     {
-      "id": "Qwen/Qwen3.8-2.4T-A95B:fireworks-ai",
-      "name": "Qwen/Qwen3.8-2.4T-A95B (fireworks-ai)",
-      "pricing": { "input": 2, "output": 6 },
-      "context_window": 1000000,
-      "default_max_tokens": 8192,
-      "reasoning": { "thinking": "never" },
-      "capabilities": { "vision": false, "audio": false }
-    },
-    {
       "id": "Qwen/Qwen3.8-27B:cerebras",
       "name": "Qwen/Qwen3.8-27B (cerebras)",
       "pricing": { "input": 0.99, "output": 1.49 },

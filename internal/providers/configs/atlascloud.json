@@ -134,15 +134,6 @@
       "capabilities": { "vision": true, "audio": false }
     },
     {
-      "id": "qwen/qwen3.5-35b-a3b",
-      "name": "Qwen3.5 35B A3B",
-      "pricing": { "input": 0.225, "output": 1.8 },
-      "context_window": 262144,
-      "default_max_tokens": 32768,
-      "reasoning": { "thinking": "never" },
-      "capabilities": { "vision": true, "audio": false }
-    },
-    {
       "id": "qwen/qwen3.5-397b-a17b",
       "name": "Qwen3.5 397BA17B",
       "pricing": { "input": 0.55, "output": 3.5, "cache_hit": 0.55 },

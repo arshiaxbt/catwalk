@@ -1747,7 +1747,7 @@
     {
       "id": "mistral-5-flash",
       "name": "Mistral 5 Flash",
-      "pricing": { "input": 0.084, "output": 0.24 },
+      "pricing": { "input": 0.168, "output": 0.48 },
       "context_window": 1000000,
       "default_max_tokens": 256000,
       "reasoning": {
@@ -1764,7 +1764,7 @@
     {
       "id": "mistral-5-nano",
       "name": "Mistral 5 Nano",
-      "pricing": { "input": 0.042, "output": 0.12 },
+      "pricing": { "input": 0.084, "output": 0.24 },
       "context_window": 1000000,
       "default_max_tokens": 256000,
       "reasoning": {
